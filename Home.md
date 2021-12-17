@@ -18,7 +18,7 @@ Start out by adding the parent configuration to your pom.
     <parent>
         <groupId>org.jboss</groupId>
         <artifactId>jboss-parent</artifactId>
-        <version>19</version>
+        <version>39</version>
     </parent>
 
 Depending on the needs of your build, you can customize the plugins and other settings using properties.
